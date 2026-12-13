@@ -288,6 +288,87 @@
             margin: 0
         }
 
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 24px;
+            align-items: start
+        }
+
+        .media-icon-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            text-decoration: none
+        }
+
+        .media-icon {
+            display: grid;
+            width: clamp(120px, 14vw, 180px);
+            aspect-ratio: 1;
+            place-items: center;
+            overflow: hidden;
+            border: 1px solid var(--l);
+            border-radius: 50%;
+            background: #fff;
+            box-shadow: 0 0 22px rgba(99, 102, 241, .14);
+            transition: .25s
+        }
+
+        .media-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .media-icon-primary {
+            background: #0d5f75
+        }
+
+        .media-icon-primary img {
+            width: 68%;
+            height: 68%;
+            object-fit: contain
+        }
+
+        .media-icon-star {
+            background: #f7f7f4
+        }
+
+        .media-icon-star img {
+            object-fit: contain;
+            padding: 16%
+        }
+
+        .media-icon-link:hover .media-icon,
+        .media-icon-link:focus-visible .media-icon {
+            transform: translateY(-5px);
+            border-color: rgba(129, 140, 248, .72);
+            box-shadow: 0 12px 32px rgba(99, 102, 241, .24)
+        }
+
+        .media-title {
+            max-width: 240px;
+            margin-top: 18px;
+            font-size: 16px;
+            line-height: 1.35;
+            font-weight: 600
+        }
+
+        .media-source {
+            margin-top: 8px;
+            color: #888;
+            font: 700 9px ui-monospace, monospace;
+            text-transform: uppercase
+        }
+
+        .media-icon-link:hover .media-title,
+        .media-icon-link:focus-visible .media-title {
+            text-decoration: underline
+        }
+
         .type {
             margin-top: auto;
             padding-top: 18px;
@@ -920,7 +1001,7 @@
             background-color: black;
         }
 
-        .sec:is(#about, #projects, #websites, #robotics, #grants-awards, #skills, #contact)
+        .sec:is(#about, #media, #projects, #websites, #robotics, #grants-awards, #skills, #contact)
         :is(.box, .card, .website-card, .role, .skills, .contact) {
             border-color: rgba(129, 140, 248, .38);
             box-shadow: 0 0 22px rgba(99, 102, 241, .14), inset 0 0 0 1px rgba(99, 102, 241, .06)
@@ -1089,6 +1170,7 @@
             }
 
             .grid,
+            .media-grid,
             .skill-list,
             .website-card {
                 grid-template-columns: 1fr
