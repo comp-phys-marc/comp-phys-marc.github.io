@@ -396,14 +396,12 @@
             order: 2
         }
 
-        .keyboard-divider,
         .state-space-divider {
             width: 100vw;
             margin: 0 calc(50% - 50vw);
             padding: 32px 0
         }
 
-        .keyboard-divider img,
         .state-space-divider canvas {
             display: block;
             width: 100%;
