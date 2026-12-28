@@ -369,8 +369,10 @@ const root = document.getElementById('site'); root.querySelector('#research').af
             'Hybrid methodology for quantum problems': [{label: 'Poster', href: 'https://comp-phys-marc.github.io/files/poster_marcus_edwards_canada.pdf'}],
             'Quantum Coin Toss Game Experiment': [{label: 'Talk', href: 'https://www.ted.com/talks/shohini_ghose_a_beginner_s_guide_to_quantum_computing'}],
             'Controlled algorithms on the IBMQX4': [{label: 'Poster', href: 'https://comp-phys-marc.github.io/files/ControlledAlgorithms.pdf'}],
-            'Plantar Stimulus and Feedback Response DAQ': [{label: 'Poster', href: 'https://www.researchgate.net/publication/392905631_Plantar_Stimulus_and_Feedback_Response_DAQ'}]
+            'Plantar Stimulus and Feedback Response DAQ': [{label: 'Poster', href: 'https://www.researchgate.net/publication/392905631_Plantar_Stimulus_and_Feedback_Response_DAQ'}],
+            'Survival Guide for Scientific Programmers in the Age of AI': [{label: 'PDF', href: 'files/survival_guide_scientific_programming.pdf'}]
         };
+        R.unshift(['2026', 'article', 'Guide', 'Survival Guide for Scientific Programmers in the Age of AI', 'A guide to scientific programming in the age of AI.']);
         const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
         const card = (m, h, p, t = '', links = []) => {
             const title = links.length ? `<a href="${esc(links[0].href)}" target="_blank" rel="noopener noreferrer">${esc(h)}</a>` : esc(h);
