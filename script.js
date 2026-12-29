@@ -283,9 +283,11 @@ const root = document.getElementById('site'); root.querySelector('#research').af
             ['Rust / Quantum computing', 'Quantum Rust', 'A simple Rust-based simulator of pure-state quantum computation.'],
             ['TypeScript / Continuous variables', 'Blackbird TypeScript', 'A TypeScript implementation of Blackbird, the low-level programming language for continuous-variable quantum computing.'],
             ['TypeScript / OpenQASM', 'OpenQASM TypeScript', 'A TypeScript implementation of QASM, the low-level language for quantum-circuit specification.'],
-            ['TypeScript / Quantum annealing', 'QMASM TypeScript', 'A TypeScript implementation of QMASM, the macro assembler for D-Wave’s quantum annealer.']
+            ['TypeScript / Quantum annealing', 'QMASM TypeScript', 'A TypeScript implementation of QMASM, the macro assembler for D-Wave’s quantum annealer.'],
+            ['MIDI / Music technology', 'Quatro MIDI', 'A guitar inspired 4-fret MIDI controller designed for optimal HCI.']
         ];
         const projectLinks = {
+            'Quatro MIDI': [{label: 'Project PDF', href: 'files/quatro.pdf'}],
             'OpenQASM 3.0 Interpreter': [{label: 'Code', href: 'https://github.com/PennyLaneAI/pennylane/blob/master/pennylane/io/qasm_interpreter.py'}],
             'Spin-Qubit Quantum Processors': [{label: 'APS presentation', href: 'https://meetings-archive.aps.org/smt/2026/mar-g19/7/'}],
             'Q# TypeScript': [
